@@ -50,3 +50,7 @@ cargo install stylua
 ```
 sudo luarocks --lua-version=5.1 install dkjson
 ```
+
+```
+pipx install platformio
+```
